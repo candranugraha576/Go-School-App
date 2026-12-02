@@ -1,1 +1,1 @@
-"# Go-School-App" 
+# Go School App
